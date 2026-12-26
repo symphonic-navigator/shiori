@@ -1,0 +1,48 @@
+[project]
+name = "tidesson-shiori"
+version = "0.1.0"
+description = "Semantic search over chosen parts of a Git repository, with the vectors committed alongside the content"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [{ name = "Tidesson Communications" }]
+keywords = ["semantic-search", "embeddings", "git", "cli", "agents"]
+classifiers = [
+    "Environment :: Console",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3 :: Only",
+]
+dependencies = ["httpx>=0.28", "numpy>=2.1"]
+
+[project.urls]
+Repository = "https://github.com/symphonic-navigator/shiori"
+
+[project.scripts]
+shiori = "shiori.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9,<0.12"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "shiori"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-xdist>=3.9.0",
+    "ruff>=0.8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["live: talks to the real providers; run with SHIORI_LIVE=1"]
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["examples", "src/shiori/templates"]  # chunkers are kept as people would write them
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "C4"]

@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "thirsty-work",
+      "title": "Thirsty Work",
+      "summary": "Act 1, the Crooked Lantern. The hero walks up to the counter, asks the innkeeper Hobb for an ale and pays with their very first coin."
+    },
+    {
+      "id": "card-sharp",
+      "title": "The Card Sharp",
+      "summary": "Act 1, the Crooked Lantern. A sailor wins every round of cards. Watch his sleeves and expose him in front of everyone."
+    },
+    {
+      "id": "cellar-rats",
+      "title": "Something in the Cellar",
+      "summary": "Act 1, the Crooked Lantern. Rats as big as cats gnaw at the barrels below the inn. Drive them out or feed them poison."
+    },
+    {
+      "id": "bar-fight",
+      "title": "Chairs Will Fly",
+      "summary": "Act 1, the Crooked Lantern. Two miners insult each other's mothers. Calm them down, or join the brawl and pay for the furniture."
+    },
+    {
+      "id": "silent-bard",
+      "title": "The Silent Bard",
+      "summary": "Act 1, the Crooked Lantern. The singer Wenna has lost her voice before the big evening. Honey from the monastery could help."
+    },
+    {
+      "id": "unpaid-bill",
+      "title": "Seven Years of Debt",
+      "summary": "Act 1, the Crooked Lantern. Hobb wants to collect the tab that a nobleman has run up over seven years."
+    },
+    {
+      "id": "stew-recipe",
+      "title": "Hobb's Secret Stew",
+      "summary": "Act 1, the Crooked Lantern. The cook has quit and taken the recipe along. Reconstruct it by tasting: thyme, plums, and something odd."
+    },
+    {
+      "id": "room-thirteen",
+      "title": "Room Thirteen",
+      "summary": "Act 1, the Crooked Lantern. Guests hear someone walking in a locked bedroom upstairs. Spend a night there."
+    },
+    {
+      "id": "arm-wrestling",
+      "title": "The Strongest Arm",
+      "summary": "Act 1, the Crooked Lantern. Beat the blacksmith's daughter Runa at arm wrestling, or lose with grace and win a friend."
+    },
+    {
+      "id": "barrel-delivery",
+      "title": "Forty Barrels",
+      "summary": "Act 1, the Crooked Lantern. The brewery's cart has a broken axle. Roll the delivery of forty barrels through the village to the inn."
+    }
+  ]
+}

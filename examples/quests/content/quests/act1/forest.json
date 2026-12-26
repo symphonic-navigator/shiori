@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "wolf-tracks",
+      "title": "Tracks in the Snow",
+      "summary": "Act 1, forest. Something kills sheep. The tracks look like a wolf's, but they walk on two legs."
+    },
+    {
+      "id": "charcoal",
+      "title": "The Charcoal Burner's Fever",
+      "summary": "Act 1, forest. A charcoal burner lies feverish in his hut. Collect willow bark and brew a tea for him."
+    },
+    {
+      "id": "lost-child",
+      "title": "Little Mika",
+      "summary": "Act 1, forest. A boy went looking for mushrooms and didn't come home. Search the woods with a lantern and call his name."
+    },
+    {
+      "id": "hollow-oak",
+      "title": "Mail in the Hollow Oak",
+      "summary": "Act 1, forest. Two feuding families secretly exchange notes in a hollow tree. Read them or leave them alone."
+    },
+    {
+      "id": "poacher",
+      "title": "A Snare for a Deer",
+      "summary": "Act 1, forest. The forester asks for the name of the poacher. He turns out to have five hungry children."
+    },
+    {
+      "id": "bandit-toll",
+      "title": "The Price of a Bridge",
+      "summary": "Act 1, forest. Masked men demand a toll at the wooden bridge. Pay, fight, or shame them into leaving."
+    },
+    {
+      "id": "moon-herb",
+      "title": "Picked at Full Moon",
+      "summary": "Act 1, forest. The healer needs a herb that blossoms only at full moon, on a clearing full of fireflies."
+    },
+    {
+      "id": "bear-cub",
+      "title": "The Trapped Cub",
+      "summary": "Act 1, forest. A bear cub is caught in an iron trap, and its mother is close. Free it quickly."
+    },
+    {
+      "id": "hermit-chess",
+      "title": "The Hermit's Endgame",
+      "summary": "Act 1, forest. A hermit has been brooding over the same chess position for a decade. Find the winning move."
+    },
+    {
+      "id": "stone-circle",
+      "title": "The Humming Stones",
+      "summary": "Act 1, forest. Standing stones hum at dusk. Touch them in the right order to open a passage."
+    }
+  ]
+}

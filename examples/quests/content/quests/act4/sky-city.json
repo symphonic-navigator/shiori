@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "airship",
+      "title": "First Class to the Clouds",
+      "summary": "Act 4, sky city. Get aboard the airship without a ticket: as a stoker, a stowaway or a baroness."
+    },
+    {
+      "id": "wind-harvest",
+      "title": "The Wind Has Died",
+      "summary": "Act 4, sky city. The city floats on the wind, and for the first time ever it is calm. Start the old propellers."
+    },
+    {
+      "id": "paper-birds",
+      "title": "Paper Birds",
+      "summary": "Act 4, sky city. A girl folds birds of paper that fly off to her imprisoned father. Follow one of them."
+    },
+    {
+      "id": "clockmaker",
+      "title": "The Clockwork Heart",
+      "summary": "Act 4, sky city. The clockmaker's wooden daughter needs a new spring for her heart before it stops ticking."
+    },
+    {
+      "id": "gravity-thief",
+      "title": "The Gravity Thief",
+      "summary": "Act 4, sky city. Things float away from the market, because somebody steals the weights that hold gravity in place."
+    },
+    {
+      "id": "falling",
+      "title": "Falling Is Easy",
+      "summary": "Act 4, sky city. The hero is pushed off the edge and has two minutes to befriend a passing griffin."
+    },
+    {
+      "id": "cloud-shepherd",
+      "title": "Sheep of Vapour",
+      "summary": "Act 4, sky city. A shepherd tends small clouds. One of them has turned black and thunders at the others."
+    },
+    {
+      "id": "glass-floor",
+      "title": "Fear of Heights",
+      "summary": "Act 4, sky city. The ambassador is afraid of heights, and the conference room has a floor of glass."
+    },
+    {
+      "id": "star-map",
+      "title": "A Star Too Many",
+      "summary": "Act 4, sky city. On the old star chart there's a light that no longer exists. The librarian blames an ink stain."
+    },
+    {
+      "id": "election",
+      "title": "Vote for Nobody",
+      "summary": "Act 4, sky city. Nobody wants to be mayor any more. Find a candidate who doesn't want the job, but would be good at it."
+    }
+  ]
+}

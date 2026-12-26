@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "witch-tea",
+      "title": "Tea With the Witch",
+      "summary": "Act 2, swamp. A witch invites the hero for tea. It would be rude to refuse and dangerous to drink."
+    },
+    {
+      "id": "will-o-wisp",
+      "title": "Don't Follow the Lights",
+      "summary": "Act 2, swamp. Little lights lure travellers into the bog. Guide a wedding party through safely."
+    },
+    {
+      "id": "frog-prince",
+      "title": "Not a Prince",
+      "summary": "Act 2, swamp. A talking frog claims that he never was a prince and wants people to stop kissing him."
+    },
+    {
+      "id": "stilt-house",
+      "title": "A House on Three Legs",
+      "summary": "Act 2, swamp. One of the four stilts of the fisherman's hut is rotten. Replace it before the house tips over."
+    },
+    {
+      "id": "leeches",
+      "title": "Doctor's Orders",
+      "summary": "Act 2, swamp. The city's doctor wants twenty leeches. There's only one way to catch them: bare legs."
+    },
+    {
+      "id": "sunken-chapel",
+      "title": "Bells Under the Water",
+      "summary": "Act 2, swamp. A chapel sank into the mud a century ago. Dive down and bring up its altar candlestick."
+    },
+    {
+      "id": "crocodile",
+      "title": "Old Toothless",
+      "summary": "Act 2, swamp. The villagers fear a crocodile that has long lost its teeth. Persuade them to let it live."
+    },
+    {
+      "id": "peat-body",
+      "title": "The Man in the Peat",
+      "summary": "Act 2, swamp. Peat cutters discover a body, a thousand years old and perfectly preserved. He still holds a letter."
+    },
+    {
+      "id": "mosquito-net",
+      "title": "The Buzzing",
+      "summary": "Act 2, swamp. Swamp fever is spreading. Sew nets against the mosquitoes with the women of the village."
+    },
+    {
+      "id": "lost-boots",
+      "title": "Stuck in the Mud",
+      "summary": "Act 2, swamp. The postman lost both his boots and all of the mail in the mud. Fish for them with a pole."
+    }
+  ]
+}

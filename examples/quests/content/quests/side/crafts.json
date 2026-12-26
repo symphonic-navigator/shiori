@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "pottery",
+      "title": "The Crooked Jug",
+      "summary": "Side quest. The potter's apprentice makes only crooked jugs. A collector from the city finds them wonderful."
+    },
+    {
+      "id": "beer-brewing",
+      "title": "Hops and Patience",
+      "summary": "Side quest. Learn how to brew with the monks: malt the barley, boil the hops and wait for six weeks."
+    },
+    {
+      "id": "quilt",
+      "title": "A Quilt of Stories",
+      "summary": "Side quest. Collect a scrap of cloth from twenty villagers, and the story that goes with it."
+    },
+    {
+      "id": "violin",
+      "title": "Wood That Sings",
+      "summary": "Side quest. The violin maker needs a spruce that grew on the north side of the mountain. Knock on trees and listen."
+    },
+    {
+      "id": "bridge-building",
+      "title": "Two Sides of a River",
+      "summary": "Side quest. Build a bridge with two engineers who haven't spoken to each other for years."
+    },
+    {
+      "id": "snow-globe",
+      "title": "A Village Under Glass",
+      "summary": "Side quest. A toymaker recreates the village in a snow globe and has forgotten what the old school looked like."
+    },
+    {
+      "id": "ink",
+      "title": "As Black as Night",
+      "summary": "Side quest. The scribe needs ink from oak galls, soot and one secret ingredient."
+    },
+    {
+      "id": "kite",
+      "title": "The Highest Kite",
+      "summary": "Side quest. Build a kite with the orphans that can be seen from the other side of the mountain."
+    },
+    {
+      "id": "perfume",
+      "title": "The Smell of Rain",
+      "summary": "Side quest. A perfumer wants to capture the scent of the first rain after a drought in a bottle."
+    },
+    {
+      "id": "gravestone",
+      "title": "Words in Stone",
+      "summary": "Side quest. The stonemason doesn't know what to write on his wife's gravestone. Help him find the words."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# Shiori: semantic search over this repository. https://github.com/symphonic-navigator/shiori
+version = 1
+
+[model]
+id = "qwen3-embedding-8b"
+dimensions = 1024
+# Sent along with every question. Say what people ask about here.
+query_instruction = "Given a question about a role-playing game, retrieve the quests that answer it"
+
+# Questions are stored in plain text in .shiori/queries/ and committed, so that a
+# question asked in one clone is free in all others.
+[query_cache]
+enabled = true    # keep the vectors of questions
+commit = true     # share them through Git; false keeps them local
+limit = 500
+
+# What is indexed. The first matching source wins. `*` stays within a directory,
+# `**` crosses directories. Files ignored by Git are never indexed.
+# A chunker is a small script in .shiori/chunkers/, or built in:
+# "builtin:markdown" splits at headings, "builtin:text" cuts pieces of `size` tokens.
+
+[[source]]
+paths = ["content/quests/**/*.json"]
+chunker = "quest.py"

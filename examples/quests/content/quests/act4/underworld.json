@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "ferryman",
+      "title": "No Coin for the Ferryman",
+      "summary": "Act 4, underworld. The ferryman of the dead demands a coin that the hero gave away long ago. Offer him a story instead."
+    },
+    {
+      "id": "three-headed-dog",
+      "title": "Good Boy, Good Boy, Good Boy",
+      "summary": "Act 4, underworld. The three-headed guard dog wants to play fetch, with three sticks at once."
+    },
+    {
+      "id": "forgotten-names",
+      "title": "The Hall of Names",
+      "summary": "Act 4, underworld. The dead fade when nobody remembers them. Read their names aloud."
+    },
+    {
+      "id": "bargain",
+      "title": "A Bargain at the Crossroads",
+      "summary": "Act 4, underworld. A polite gentleman offers to bring back a dead friend. The price is written in very small letters."
+    },
+    {
+      "id": "river-memory",
+      "title": "Don't Drink",
+      "summary": "Act 4, underworld. Whoever drinks from the river forgets everything. A thirsty companion already kneels on the bank."
+    },
+    {
+      "id": "bureaucracy",
+      "title": "Form 666",
+      "summary": "Act 4, underworld. To leave the realm of the dead one needs a stamp from an office that is always closed."
+    },
+    {
+      "id": "lost-soul",
+      "title": "She Doesn't Know Yet",
+      "summary": "Act 4, underworld. A woman looks for the way home and hasn't noticed that she died. Break it to her gently."
+    },
+    {
+      "id": "demon-cook",
+      "title": "Hell's Kitchen",
+      "summary": "Act 4, underworld. A demon wants to become a pastry chef. Teach him to bake without setting fire to everything."
+    },
+    {
+      "id": "mirror-self",
+      "title": "The Other One",
+      "summary": "Act 4, underworld. In a black mirror stands the hero, but with worse manners. Defeat them by apologising."
+    },
+    {
+      "id": "rebellion",
+      "title": "Paradise for All",
+      "summary": "Act 4, underworld. The lost souls want to storm the gates. Lead them, or betray them to the guards."
+    }
+  ]
+}

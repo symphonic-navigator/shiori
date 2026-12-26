@@ -1,0 +1,27 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"$CLAUDE_PROJECT_DIR\"/.claude/hooks/ensure-shiori.sh",
+            "timeout": 120
+          }
+        ]
+      }
+    ]
+  },
+  "permissions": {
+    "allow": [
+      "Bash(shiori search *)",
+      "Bash(shiori sync)",
+      "Bash(shiori check)",
+      "Bash(shiori chunk *)",
+      "Bash(shiori eval)",
+      "Bash(shiori doctor)",
+      "Bash(shiori --agent-help *)"
+    ]
+  }
+}

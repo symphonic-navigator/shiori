@@ -1,0 +1,12 @@
+#
+# [[source]]
+# paths = ["docs/**/*.md"]
+# exclude = ["docs/archive/**"]
+# chunker = "builtin:markdown"
+#
+# [[source]]
+# paths = ["notes/**/*.txt"]
+# chunker = "builtin:text"
+# size = 400
+# pre_roll = 50
+# post_roll = 50

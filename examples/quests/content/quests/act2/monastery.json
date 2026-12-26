@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "copyist",
+      "title": "One Wrong Letter",
+      "summary": "Act 2, monastery. A monk made a spelling mistake in the holy book, and now a prayer summons frogs."
+    },
+    {
+      "id": "herb-garden",
+      "title": "Weeds and Wonders",
+      "summary": "Act 2, monastery. Brother Anselm can't tell the poisonous plants from the healing ones any more. Sort the herb garden."
+    },
+    {
+      "id": "vow-silence",
+      "title": "Without a Word",
+      "summary": "Act 2, monastery. Ask the monks who opened the gate, although all of them have taken a vow of silence."
+    },
+    {
+      "id": "relic",
+      "title": "The Saint's Third Hand",
+      "summary": "Act 2, monastery. Three churches claim to own the saint's right hand. The abbot wants the truth, quietly."
+    },
+    {
+      "id": "choir",
+      "title": "A Voice Is Missing",
+      "summary": "Act 2, monastery. The choir lacks a bass for the feast. Persuade the grumpy gatekeeper to sing."
+    },
+    {
+      "id": "library-fire",
+      "title": "Save the Books",
+      "summary": "Act 2, monastery. The library is burning. There is time to carry out only four books. Choose."
+    },
+    {
+      "id": "wine-cellar",
+      "title": "The Thirsty Brother",
+      "summary": "Act 2, monastery. The communion wine is disappearing. Discover which of the brothers has a key to the cellar."
+    },
+    {
+      "id": "snowed-in",
+      "title": "Eleven Days of Snow",
+      "summary": "Act 2, monastery. The pass is closed and food is short. Ration the supplies fairly."
+    },
+    {
+      "id": "donkey",
+      "title": "Stubborn as Matthias",
+      "summary": "Act 2, monastery. The donkey Matthias refuses to carry stones uphill. Find out what he is afraid of."
+    },
+    {
+      "id": "crypt",
+      "title": "What the Abbot Buried",
+      "summary": "Act 2, monastery. A fresh grave in the old crypt bears no name. The abbot avoids the question."
+    }
+  ]
+}

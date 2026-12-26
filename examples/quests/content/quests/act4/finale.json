@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "old-friends",
+      "title": "All Who Came Along",
+      "summary": "Act 4, finale. Gather the companions from all of the acts. Some have to be asked for forgiveness first."
+    },
+    {
+      "id": "last-supper",
+      "title": "One More Evening",
+      "summary": "Act 4, finale. The evening before the last battle, everybody cooks together and nobody speaks of tomorrow."
+    },
+    {
+      "id": "tower-stairs",
+      "title": "A Thousand Steps",
+      "summary": "Act 4, finale. The sorcerer's tower has a thousand steps, and on each landing waits a temptation."
+    },
+    {
+      "id": "sorcerer",
+      "title": "The Lonely Sorcerer",
+      "summary": "Act 4, finale. The sorcerer has conquered everything and has nobody to talk to. Defeat him or listen to him."
+    },
+    {
+      "id": "broken-sword",
+      "title": "Reforged",
+      "summary": "Act 4, finale. The sword broke in the decisive moment. Torvald works all night to weld it together."
+    },
+    {
+      "id": "choice",
+      "title": "The Lever",
+      "summary": "Act 4, finale. Pull the lever and magic disappears from the world for good, along with all of its dangers."
+    },
+    {
+      "id": "sacrifice",
+      "title": "Somebody Has to Stay",
+      "summary": "Act 4, finale. The gate can be closed only from the inside. Draw straws, or volunteer."
+    },
+    {
+      "id": "farewell",
+      "title": "The Same Pier",
+      "summary": "Act 4, finale. The hero stands on the quay again. Say goodbye to Brenna, who stamps the papers this time."
+    },
+    {
+      "id": "epilogue-letter",
+      "title": "Many Years Later",
+      "summary": "Act 4, finale. A letter arrives from a pupil who has become headmaster and asks for advice."
+    },
+    {
+      "id": "new-hero",
+      "title": "Somebody New Gets Off the Boat",
+      "summary": "Act 4, finale. A young traveller without papers comes ashore. Decide what advice you give them."
+    }
+  ]
+}

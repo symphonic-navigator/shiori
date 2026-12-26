@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "last-well",
+      "title": "Three Waterskins",
+      "summary": "Act 2, desert. A caravan has water for one more day. The guide says left, the map says right."
+    },
+    {
+      "id": "sand-ship",
+      "title": "Sailing the Dunes",
+      "summary": "Act 2, desert. An inventor has built a ship on runners. Be the first to steer it across the dunes."
+    },
+    {
+      "id": "mirage-city",
+      "title": "The City That Isn't There",
+      "summary": "Act 2, desert. A town appears on the horizon every noon. A mapmaker insists on drawing it."
+    },
+    {
+      "id": "camel-race",
+      "title": "The Slowest Camel",
+      "summary": "Act 2, desert. Win a race in which the camel that arrives last is the winner."
+    },
+    {
+      "id": "tomb-riddle",
+      "title": "Three Doors, One Liar",
+      "summary": "Act 2, desert. Statues guard the entrance to a tomb. One of them always lies."
+    },
+    {
+      "id": "glassblower",
+      "title": "Lightning Glass",
+      "summary": "Act 2, desert. Collect glass where lightning struck the sand. The glassblower turns it into a lens."
+    },
+    {
+      "id": "scorpion",
+      "title": "In the Sleeping Bag",
+      "summary": "Act 2, desert. A scorpion has stung the caravan's cook. Ride through the night to fetch the antidote."
+    },
+    {
+      "id": "star-reader",
+      "title": "The Woman Who Reads Stars",
+      "summary": "Act 2, desert. An astronomer's telescope is broken a week before the comet passes. Find a new lens."
+    },
+    {
+      "id": "oasis-dispute",
+      "title": "Whose Oasis?",
+      "summary": "Act 2, desert. Two tribes claim the same spring. Read the old treaty, which is woven into a carpet."
+    },
+    {
+      "id": "buried-statue",
+      "title": "Only the Nose",
+      "summary": "Act 2, desert. A stone nose sticks out of the sand. Excavate the giant statue with an archaeologist."
+    }
+  ]
+}

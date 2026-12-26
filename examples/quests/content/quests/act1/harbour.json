@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "first-steps",
+      "title": "Off the Boat",
+      "summary": "Act 1, harbour. The hero arrives by ship without papers and has to talk the customs officer Brenna into letting them ashore."
+    },
+    {
+      "id": "lost-crate",
+      "title": "Crate Number Nine",
+      "summary": "Act 1, harbour. A crate with surgical tools went missing from the quay. The dockhand Olm suspects the gulls, the hero finds a smuggler."
+    },
+    {
+      "id": "net-mender",
+      "title": "Holes in the Net",
+      "summary": "Act 1, harbour. Old Tamsin can no longer thread her needle. The hero repairs three fishing nets for her."
+    },
+    {
+      "id": "lighthouse-oil",
+      "title": "Light for the Lighthouse",
+      "summary": "Act 1, harbour. The keeper has run out of oil, and a storm is coming. Carry two canisters up the stairs before nightfall."
+    },
+    {
+      "id": "rope-thief",
+      "title": "Who Cuts the Ropes?",
+      "summary": "Act 1, harbour. Every night somebody cuts the mooring lines. The hero lies in wait and catches the harbourmaster's own son."
+    },
+    {
+      "id": "figurehead",
+      "title": "The Weeping Figurehead",
+      "summary": "Act 1, harbour. Water runs from the eyes of a ship's wooden figurehead. The carpenter wants to know why before he sets sail."
+    },
+    {
+      "id": "stowaway",
+      "title": "A Mouth Too Many",
+      "summary": "Act 1, harbour. Captain Idris misses bread from the galley. In the hold sits a girl who ran away from the orphanage."
+    },
+    {
+      "id": "gull-king",
+      "title": "King of the Gulls",
+      "summary": "Act 1, harbour. A huge gull steals hats. Climb the mast and bring back the mayor's bowler."
+    },
+    {
+      "id": "customs-seal",
+      "title": "Sealed and Signed",
+      "summary": "Act 1, harbour. A merchant asks the hero to forge a customs seal. Accept, refuse, or report him to Brenna."
+    },
+    {
+      "id": "last-ferry",
+      "title": "The Last Ferry",
+      "summary": "Act 1, harbour. The ferry leaves in ten minutes and the widow Karo is still at the graveyard. Bring her to the pier in time."
+    }
+  ]
+}
