@@ -23,14 +23,18 @@ Repository = "https://github.com/symphonic-navigator/shiori"
 shiori = "shiori.cli:main"
 
 [build-system]
-requires = ["uv_build>=0.9"]
+requires = ["uv_build>=0.9,<0.12"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
 module-name = "shiori"
 
 [dependency-groups]
-dev = ["pytest>=8", "ruff>=0.8"]
+dev = [
+    "pytest>=8",
+    "pytest-xdist>=3.9.0",
+    "ruff>=0.8",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

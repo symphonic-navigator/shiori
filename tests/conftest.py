@@ -4,10 +4,13 @@ import json
 import os
 import subprocess
 import textwrap
+from dataclasses import replace
 from pathlib import Path
 
 import pytest
+from fake import FakeProvider
 
+from shiori import providers
 from shiori.cli import main
 
 QUEST_CHUNKER = """\
@@ -111,7 +114,7 @@ class Repo:
 
 
 @pytest.fixture(autouse=True)
-def clean_environment(tmp_path_factory, monkeypatch):
+def clean_environment(request, tmp_path_factory, monkeypatch):
     """No test sees the developer's keys, provider choice or Git settings."""
     for name in list(os.environ):
         if name.startswith("SHIORI_") and name != "SHIORI_LIVE" or name.endswith("_API_KEY"):
@@ -122,6 +125,35 @@ def clean_environment(tmp_path_factory, monkeypatch):
         monkeypatch.setenv(f"GIT_{role}_NAME", "Test")
         monkeypatch.setenv(f"GIT_{role}_EMAIL", "test@example.com")
     monkeypatch.setenv("GIT_CONFIG_GLOBAL", os.devnull)
+    monkeypatch.setattr(providers, "BACKOFF", 0.01)
+    if not request.node.get_closest_marker("live"):
+        for name in providers.BUILTIN:
+            point(monkeypatch, name, "http://127.0.0.1:9/embeddings")  # nobody listens there
+
+
+def point(monkeypatch, name: str, url: str) -> None:
+    monkeypatch.setitem(providers.BUILTIN, name, replace(providers.BUILTIN[name], url=url))
+
+
+@pytest.fixture
+def fake(monkeypatch, clean_environment):
+    """Both built-in providers, served by a fake. TensorX is the chosen one."""
+    server = FakeProvider()
+    for name in providers.BUILTIN:
+        point(monkeypatch, name, server.url(name))
+    monkeypatch.setenv("SHIORI_PROVIDER", "tensorx")
+    monkeypatch.setenv("SHIORI_AUTH", "proxy")
+    yield server
+    server.close()
+
+
+@pytest.fixture
+def synced(repo, fake) -> Repo:
+    """The example repository, synced and committed, with the provider's log empty."""
+    repo.ok("sync")
+    repo.commit("vectors")
+    fake.forget()
+    return repo
 
 
 @pytest.fixture

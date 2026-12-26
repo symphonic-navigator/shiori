@@ -8,9 +8,9 @@ import sys
 from pathlib import Path
 
 from . import __version__
-from .chunking import collect, shorten
+from .chunking import collect
 from .config import load
-from .errors import CHUNKER, USAGE, ShioriError
+from .errors import CHUNKER, FAILED, USAGE, ShioriError
 from .files import find_root, list_files
 from .models import estimate_tokens
 from .output import cut, indent, note, payload_text, print_json
@@ -60,12 +60,153 @@ def cmd_chunk(args: argparse.Namespace) -> int:
     return 0
 
 
+def _confirm(yes: bool):
+    def ask(question: str) -> bool:
+        if yes:
+            return True
+        if not (sys.stdin.isatty() and sys.stderr.isatty()):
+            return False
+        print(f"{question} Continue? [y/N] ", end="", file=sys.stderr, flush=True)
+        return sys.stdin.readline().strip().lower() in ("y", "yes")
+
+    return ask
+
+
 def cmd_sync(args: argparse.Namespace) -> int:
-    root = find_root(Path.cwd())
-    config = load(root)
-    collected = collect(config, list_files(root), not args.no_exec)
-    note(shorten(collected.notices))
+    from .sync import sync
+
+    report = sync(
+        load(find_root(Path.cwd())),
+        dry_run=args.dry_run,
+        rebuild=args.rebuild,
+        prune=args.prune,
+        execute=not args.no_exec,
+        confirm=_confirm(args.yes),
+        progress=lambda done, total: note(f"embedded {done} of {total}"),
+    )
+    for notice in report.notices:
+        note(f"note: {notice}")
+    for line in report.lines:
+        print(line)
+    if report.failed:
+        note(f"error: {len(report.failed)} files can't be used; the vectors they had were kept:")
+        for path, reason in report.failed.items():
+            note(f"  {path}: {reason}")
+        note("next: correct them or their chunker, or exclude them in .shiori/config.toml.")
+        return CHUNKER
     return 0
+
+
+def cmd_check(args: argparse.Namespace) -> int:
+    from .sync import check
+
+    problems, report = check(load(find_root(Path.cwd())), not args.no_exec)
+    for notice in report.notices:
+        note(f"note: {notice}")
+    if problems:
+        for problem in problems:
+            print(problem)
+        note(f"error: {len(problems)} problems.\nnext: run `shiori sync` and commit .shiori/.")
+        return FAILED
+    for line in report.lines:
+        print(line)
+    return 0
+
+
+def cmd_search(args: argparse.Namespace) -> int:
+    from .search import search
+
+    if args.top < 1:
+        raise ShioriError("--top must be at least 1.", "Try --top 5.")
+    result = search(
+        load(find_root(Path.cwd())),
+        args.question,
+        top=args.top,
+        scope=args.path,
+        words=args.words,
+        execute=not args.no_exec,
+        progress=(lambda message: None) if args.json else note,
+    )
+    hits = [(h, *cut(h.chunk.payload, args.full)) for h in result.hits]
+    if args.json:
+        print_json(
+            {
+                "schema": 1,
+                "question": args.question,
+                "mode": result.mode,
+                "hits": [
+                    {
+                        "path": h.chunk.path,
+                        "anchor": h.chunk.anchor,
+                        "line": h.chunk.line,
+                        "score": round(h.score, 4),
+                        "payload": payload,
+                        "cut": was_cut,
+                    }
+                    for h, payload, was_cut in hits
+                ],
+                "not_searched": result.not_searched,
+                "notices": result.notices,
+            }
+        )
+        return 0
+    for notice in result.notices:
+        note(f"note: {notice}")
+    if result.not_searched:
+        note(f"note: not searched: {', '.join(result.not_searched)}")
+    if not hits:
+        print("Nothing found.")
+    for number, (h, payload, was_cut) in enumerate(hits, 1):
+        line = f":{h.chunk.line}" if h.chunk.line else ""
+        print(f"{number}. {h.score:.3f}  {h.chunk.path}{line}  {h.chunk.anchor}")
+        print(indent(payload_text(payload)) + (" … (cut, see --full)" if was_cut else ""))
+    return 0
+
+
+def cmd_eval(args: argparse.Namespace) -> int:
+    from .evaluate import evaluate
+
+    result = evaluate(load(find_root(Path.cwd())), not args.no_exec, (lambda message: None) if args.json else note)
+    total, found = len(result.rows), result.found("meaning")
+    if args.json:
+        summary = {k: {"found": result.found(k), "first": result.first(k)} for k in ("meaning", "words")}
+        rows = [
+            {
+                "ask": r.question.ask,
+                "expect": list(r.question.expect),
+                "rank_meaning": r.meaning,
+                "rank_words": r.words,
+            }
+            for r in result.rows
+        ]
+        print_json({"schema": 1, "top": result.top, "total": total, **summary, "questions": rows})
+    else:
+        for notice in result.notices:
+            note(f"note: {notice}")
+        print("Rank of the expected hit:\n\nmeaning  words  question")
+        for r in result.rows:
+            print(f"{r.meaning or '-':>7}  {r.words or '-':>5}  {r.question.ask}")
+        print()
+        for kind in ("meaning", "words"):
+            print(
+                f"by {kind + ':':<8} {result.found(kind)} of {total} in the top {result.top}, "
+                f"{result.first(kind)} in first place"
+            )
+    if found < total:
+        note(
+            f"error: {total - found} of {total} questions miss their hit in the top {result.top}.\n"
+            "next: look at the texts with `shiori chunk <file>`; often a summary in plain language is missing."
+        )
+        return FAILED
+    return 0
+
+
+def cmd_doctor(args: argparse.Namespace) -> int:
+    from .doctor import doctor
+
+    lines, code = doctor(Path.cwd())
+    print("\n".join(lines))
+    return code
 
 
 def parser() -> argparse.ArgumentParser:
@@ -93,10 +234,26 @@ def parser() -> argparse.ArgumentParser:
 
     p = command("sync", cmd_sync, "Bring the vectors in line with the files.")
     p.add_argument("--dry-run", action="store_true", help="show what would happen, change nothing")
+    p.add_argument("--rebuild", action="store_true", help="embed everything again, after a change of the model")
+    p.add_argument("--yes", action="store_true", help="don't ask before a rebuild")
+    p.add_argument("--prune", action="store_true", help="remove orphaned shards even if they are many")
+
+    command("check", cmd_check, "Are all vectors up to date? Needs no network and no key.")
+
+    p = command("search", cmd_search, "Search by meaning.", json=True)
+    p.add_argument("question")
+    p.add_argument("--top", type=int, default=5, metavar="N", help="how many hits to show (default: 5)")
+    p.add_argument("--path", metavar="PATH", help="only below this directory or pattern, from the repository's root")
+    p.add_argument("--words", action="store_true", help="search by words instead, without a provider")
+    p.add_argument("--full", action="store_true", help="don't cut long payloads")
+
+    command("eval", cmd_eval, "Run the questions in .shiori/eval.toml, compare meaning with words.", json=True)
 
     p = command("chunk", cmd_chunk, "Show what a chunker makes of a file, without embedding.", json=True)
     p.add_argument("file")
     p.add_argument("--full", action="store_true", help="don't cut long payloads")
+
+    command("doctor", cmd_doctor, "Check configuration, provider, key and vector space.", executes=False)
     return top
 
 
@@ -118,5 +275,8 @@ def main(argv: list[str] | None = None) -> int:
     except BrokenPipeError:
         os.dup2(os.open(os.devnull, os.O_WRONLY), sys.stdout.fileno())
         return 0
+    except OSError as e:
+        print(f"error: {e}\nnext: check that the file exists and that you may read and write it.", file=sys.stderr)
+        return USAGE
     except KeyboardInterrupt:
         return 130
