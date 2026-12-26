@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "pickpocket",
+      "title": "Light Fingers",
+      "summary": "Act 2, city. A child steals the hero's purse in the crowd. Chase her across the rooftops, then hear her story."
+    },
+    {
+      "id": "clock-tower",
+      "title": "Five Minutes Late",
+      "summary": "Act 2, city. The clock on the tower runs slow, and the whole town with it. Oil the gears and remove a pigeon's nest."
+    },
+    {
+      "id": "forged-painting",
+      "title": "Two Mona Veras",
+      "summary": "Act 2, city. A gallery owns the same portrait twice. Find out which one is the forgery."
+    },
+    {
+      "id": "sewer",
+      "title": "Below the Streets",
+      "summary": "Act 2, city. The sewers are blocked and something is breathing down there. Take a torch and a peg for your nose."
+    },
+    {
+      "id": "courtroom",
+      "title": "Witness for the Defence",
+      "summary": "Act 2, city. An innocent cook is on trial for poisoning a duke. Find evidence before the judge returns."
+    },
+    {
+      "id": "print-shop",
+      "title": "Freedom of the Press",
+      "summary": "Act 2, city. The censor wants to close a small newspaper. Smuggle the last edition out of the print shop."
+    },
+    {
+      "id": "lost-dog",
+      "title": "Duke, Come Back",
+      "summary": "Act 2, city. An old lady's poodle ran away during the fireworks. He hides behind the butcher's shop."
+    },
+    {
+      "id": "tailor",
+      "title": "A Coat for the Ball",
+      "summary": "Act 2, city. The hero needs evening dress for the governor's ball. The tailor wants spider silk in return."
+    },
+    {
+      "id": "bank-vault",
+      "title": "The Honest Burglar",
+      "summary": "Act 2, city. A banker hires the hero to break into his own vault, to test the locks."
+    },
+    {
+      "id": "street-kitchen",
+      "title": "Soup for Two Hundred",
+      "summary": "Act 2, city. Cook for the poor on the market square with whatever the traders are willing to donate."
+    }
+  ]
+}

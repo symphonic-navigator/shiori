@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "exploding-cauldron",
+      "title": "Too Much Sulphur",
+      "summary": "Act 3, school of magic. A potion blew up the classroom. Clean up before the headmistress is back."
+    },
+    {
+      "id": "wand-shop",
+      "title": "A Wand With Opinions",
+      "summary": "Act 3, school of magic. The hero's new wand criticises every spell. Return it or learn to listen."
+    },
+    {
+      "id": "invisible-exam",
+      "title": "The Invisible Student",
+      "summary": "Act 3, school of magic. A pupil made herself invisible before the exam and can't undo it. Find her by her sneezing."
+    },
+    {
+      "id": "flying-carpet",
+      "title": "Learner's Licence",
+      "summary": "Act 3, school of magic. Pass the driving test on a flying carpet, including parking backwards."
+    },
+    {
+      "id": "golem",
+      "title": "The Golem Wants a Day Off",
+      "summary": "Act 3, school of magic. The clay golem that cleans the halls demands a free Sunday. The rector is outraged."
+    },
+    {
+      "id": "time-loop",
+      "title": "Tuesday Again",
+      "summary": "Act 3, school of magic. The same day repeats itself over and over. Only the hero and the janitor notice."
+    },
+    {
+      "id": "familiar",
+      "title": "A Familiar for Pip",
+      "summary": "Act 3, school of magic. Pip is the only pupil without an animal companion. Help him, although he is allergic to fur."
+    },
+    {
+      "id": "shrunken-professor",
+      "title": "Professor in a Teacup",
+      "summary": "Act 3, school of magic. A shrinking spell hit the professor. Protect him from the school's cat until it wears off."
+    },
+    {
+      "id": "forbidden-shelf",
+      "title": "The Book That Bites",
+      "summary": "Act 3, school of magic. Bring back an overdue book to the forbidden section. It bites."
+    },
+    {
+      "id": "weather-machine",
+      "title": "Rain on Demand",
+      "summary": "Act 3, school of magic. Students bewitched the weather, and now it has been hailing in the dining hall for days."
+    }
+  ]
+}

@@ -42,6 +42,7 @@ markers = ["live: talks to the real providers; run with SHIORI_LIVE=1"]
 
 [tool.ruff]
 line-length = 120
+extend-exclude = ["examples", "src/shiori/templates"]  # chunkers are kept as people would write them
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "SIM", "C4"]

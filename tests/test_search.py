@@ -265,6 +265,14 @@ def test_eval_fails_when_a_question_misses(synced):
     assert result.code == 1 and "1 of 2" in result.out
 
 
+def test_eval_can_accept_a_known_miss(synced):
+    text = EVAL.replace("quests/beer", "quests/rats")
+    synced.write(".shiori/eval.toml", "top = 1\nminimum = 1\n" + text)
+    assert "1 of 2" in synced.ok("eval").out
+    synced.write(".shiori/eval.toml", "top = 1\nminimum = 3\n" + text)
+    assert synced.run("eval").code == 2
+
+
 @pytest.mark.parametrize(
     ("text", "problem"),
     [

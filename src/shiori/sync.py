@@ -6,6 +6,7 @@ from collections.abc import Callable, Iterator
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from contextlib import contextmanager
 from dataclasses import dataclass, field, replace
+from threading import Event
 
 from . import queries
 from .cache import Cache
@@ -106,25 +107,30 @@ def embed_missing(
     done: dict[str, tuple[str, str]] = {}
     failure: ShioriError | None = None
     name = client.provider.name
+    stop = Event()  # cancelled futures would never come out of as_completed
+
+    def embed(batch: list[tuple[str, str]]):
+        return None if stop.is_set() else client.embed([text for _, text in batch])
+
     with ThreadPoolExecutor(PARALLEL) as pool:
-        jobs = {pool.submit(client.embed, [text for _, text in batch]): batch for batch in batches}
+        jobs = {pool.submit(embed, batch): batch for batch in batches}
         try:
             for job in as_completed(jobs):
-                if job.cancelled():
-                    continue
                 try:
-                    vectors = encode(shorten(job.result(), config.dimensions))
+                    full = job.result()
                 except ShioriError as e:
                     failure = failure or e
-                    pool.shutdown(wait=False, cancel_futures=True)
+                    stop.set()
                     continue
+                if full is None:
+                    continue
+                vectors = encode(shorten(full, config.dimensions))
                 hashes = [h for h, _ in jobs[job]]
                 cache.add_vectors(config.space, [(h, name, v) for h, v in zip(hashes, vectors, strict=True)])
                 done |= {h: (v, name) for h, v in zip(hashes, vectors, strict=True)}
                 progress(len(done), len(missing))
-        except BaseException:
-            pool.shutdown(wait=False, cancel_futures=True)
-            raise
+        finally:
+            stop.set()
     if failure:
         raise type(failure)(
             f"{failure}\n{len(done)} of {len(missing)} texts are embedded and kept in the local cache.",

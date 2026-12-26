@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "iron-ore",
+      "title": "Ore for the Smith",
+      "summary": "Act 2, mine. The smith Torvald has no iron left. Bring him ten lumps of ore from the lower shaft."
+    },
+    {
+      "id": "trapped-miners",
+      "title": "Air for Three Hours",
+      "summary": "Act 2, mine. A tunnel collapsed and six workers are buried. Dig them out before the air runs out."
+    },
+    {
+      "id": "canary",
+      "title": "The Canary Stopped Singing",
+      "summary": "Act 2, mine. The bird in the cage has gone quiet. Lead everybody out before the gas reaches them."
+    },
+    {
+      "id": "ghost-cart",
+      "title": "The Cart That Runs Alone",
+      "summary": "Act 2, mine. At midnight a mine cart rolls through the shafts with nobody inside. Jump on and see where it goes."
+    },
+    {
+      "id": "strike",
+      "title": "Down Tools",
+      "summary": "Act 2, mine. The miners refuse to work until they get safer beams. Negotiate between them and the owner Lady Vex."
+    },
+    {
+      "id": "blind-fish",
+      "title": "Fish Without Eyes",
+      "summary": "Act 2, mine. A scholar pays for a living specimen of the pale fish from the underground lake."
+    },
+    {
+      "id": "gold-fever",
+      "title": "Fool's Gold",
+      "summary": "Act 2, mine. A young miner believes he has struck it rich. Tell him that it's pyrite before he quits his job."
+    },
+    {
+      "id": "old-map",
+      "title": "Shaft Zero",
+      "summary": "Act 2, mine. An old plan shows a shaft that nobody remembers. Somebody has bricked it up from the inside."
+    },
+    {
+      "id": "dynamite",
+      "title": "Handle With Care",
+      "summary": "Act 2, mine. Carry a box of explosives through three levels without stumbling."
+    },
+    {
+      "id": "lamp-oil",
+      "title": "Lights Out",
+      "summary": "Act 2, mine. Someone sells the workers watered-down lamp oil. Trace it back to the storekeeper."
+    }
+  ]
+}

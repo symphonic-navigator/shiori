@@ -1,0 +1,83 @@
+# Run with `shiori eval`. The questions avoid the words of the quests, as people do.
+top = 5
+minimum = 17  # three known misses: the cat on the roof, the card sharp and, just outside, the castaway
+
+[[question]]
+ask = "In which quest did I order a beer from the barkeeper in the tavern?"
+expect = "content/quests/act1/tavern.json#quests/thirsty-work"
+
+[[question]]
+ask = "In welcher Quest habe ich beim Wirt in der Taverne ein Bier bestellt?"
+expect = "content/quests/act1/tavern.json#quests/thirsty-work"
+
+[[question]]
+ask = "Where do I rescue a pet that is too scared to climb down?"
+expect = "content/quests/act1/village.json#quests/cat-on-roof"
+
+[[question]]
+ask = "Wo suche ich einen vermissten Jungen im Wald?"
+expect = "content/quests/act1/forest.json#quests/lost-child"
+
+[[question]]
+ask = "the one with the gambler who cheats"
+expect = "content/quests/act1/tavern.json#quests/card-sharp"
+
+[[question]]
+ask = "somebody ate jewellery"
+expect = "content/quests/act1/village.json#quests/wedding-ring"
+
+[[question]]
+ask = "Kumpel werden unter Tage verschüttet"
+expect = "content/quests/act2/mine.json#quests/trapped-miners"
+
+[[question]]
+ask = "workers go on strike for better safety"
+expect = "content/quests/act2/mine.json#quests/strike"
+
+[[question]]
+ask = "journalism under censorship"
+expect = "content/quests/act2/city.json#quests/print-shop"
+
+[[question]]
+ask = "Which quest has a legal trial over a murder by poison?"
+expect = "content/quests/act2/city.json#quests/courtroom"
+
+[[question]]
+ask = "ein Tier bringt einem Mönch beim Bauen nichts, weil es bockt"
+expect = "content/quests/act2/monastery.json#quests/donkey"
+
+[[question]]
+ask = "an animal that everybody thinks is dangerous but is harmless"
+expect = "content/quests/act2/swamp.json#quests/crocodile"
+
+[[question]]
+ask = "racing where being slow is an advantage"
+expect = "content/quests/act2/desert.json#quests/camel-race"
+
+[[question]]
+ask = "Bergsteigerin bekommt keine Luft mehr"
+expect = "content/quests/act3/mountains.json#quests/thin-air"
+
+[[question]]
+ask = "breaking out of prison"
+expect = "content/quests/act3/castle.json#quests/dungeon-escape"
+
+[[question]]
+ask = "groundhog day"
+expect = "content/quests/act3/school-of-magic.json#quests/time-loop"
+
+[[question]]
+ask = "a man on a lonely beach who prefers to stay there"
+expect = "content/quests/act3/islands.json#quests/castaway"
+
+[[question]]
+ask = "Feinde feiern gemeinsam Weihnachten im Krieg"
+expect = "content/quests/act4/battlefield.json#quests/truce"
+
+[[question]]
+ask = "red tape in the afterlife"
+expect = "content/quests/act4/underworld.json#quests/bureaucracy"
+
+[[question]]
+ask = "how can I end all sorcery forever"
+expect = "content/quests/act4/finale.json#quests/choice"

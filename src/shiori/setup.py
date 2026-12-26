@@ -48,3 +48,11 @@ def init(directory: Path, example: str | None) -> list[str]:
     for name, content in files.items():
         (base / name).write_text(content, encoding="utf-8")
     return [f"{SHIORI}/{name}" for name in files]
+
+
+def agent_help(page: str) -> str:
+    """The pages for agents ship with the tool, so they always fit the installed version."""
+    text = (resources.files("shiori") / "help" / f"{page}.md").read_text(encoding="utf-8")
+    code = template("quest.py").splitlines()
+    example = "\n".join(line for line in code if not line.startswith("#")).replace("\n\n\n", "\n\n")
+    return text.replace("@PRIVACY@", PRIVACY).replace("@EXAMPLE@", example.strip())

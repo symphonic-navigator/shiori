@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "avalanche",
+      "title": "White Thunder",
+      "summary": "Act 3, mountains. An avalanche has cut off a herdsman's hut. Search the snow with a dog for survivors."
+    },
+    {
+      "id": "yeti",
+      "title": "Large Footprints",
+      "summary": "Act 3, mountains. A hunter wants the yeti's fur. The yeti only wants its scarf back."
+    },
+    {
+      "id": "rope-bridge",
+      "title": "One at a Time",
+      "summary": "Act 3, mountains. The rope bridge will carry only one person. The group has to cross with a heavy chest."
+    },
+    {
+      "id": "eagle-egg",
+      "title": "The Fallen Egg",
+      "summary": "Act 3, mountains. An eagle's egg has rolled out of the nest. Climb the cliff and put it back."
+    },
+    {
+      "id": "dwarf-door",
+      "title": "Speak, Friend, Louder",
+      "summary": "Act 3, mountains. The gate of the dwarves opens at a password, but the doorkeeper has become hard of hearing."
+    },
+    {
+      "id": "cable-car",
+      "title": "Halfway Up",
+      "summary": "Act 3, mountains. The cable car stops above the abyss with the hero and an arch-enemy inside. Talk or fight."
+    },
+    {
+      "id": "goat-cheese",
+      "title": "The Cheese Smugglers",
+      "summary": "Act 3, mountains. A cheese is taxed so heavily that shepherds carry it across the border at night. Lead the mules."
+    },
+    {
+      "id": "thin-air",
+      "title": "Above the Clouds",
+      "summary": "Act 3, mountains. A mountaineer has altitude sickness just below the summit. Turn back with her or go on alone."
+    },
+    {
+      "id": "echo-cave",
+      "title": "The Echo That Answers",
+      "summary": "Act 3, mountains. In a cave the echo gives answers instead of repeating. Ask it three questions."
+    },
+    {
+      "id": "frozen-soldier",
+      "title": "A Hundred Winters",
+      "summary": "Act 3, mountains. A soldier has been frozen in the glacier since the old war. He thaws and wants to report to his general."
+    }
+  ]
+}

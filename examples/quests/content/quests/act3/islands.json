@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "message-bottle",
+      "title": "Post From the Sea",
+      "summary": "Act 3, islands. A message in a bottle asks for rescue. It is forty years old, but someone still waits."
+    },
+    {
+      "id": "volcano",
+      "title": "The Mountain Is Smoking",
+      "summary": "Act 3, islands. The volcano is about to erupt and the islanders won't leave without their ancestors' masks."
+    },
+    {
+      "id": "pirate-parrot",
+      "title": "The Parrot Knows",
+      "summary": "Act 3, islands. The pirate is dead, but his parrot knows half of the way to the treasure. The other half costs nuts."
+    },
+    {
+      "id": "mermaid-court",
+      "title": "Lawyer for a Mermaid",
+      "summary": "Act 3, islands. A mermaid sues the fishermen over their nets. Represent her or them."
+    },
+    {
+      "id": "sunken-ship",
+      "title": "Forty Fathoms Down",
+      "summary": "Act 3, islands. Dive to the wreck of the Morning Star and recover the logbook."
+    },
+    {
+      "id": "castaway",
+      "title": "Friday in Reverse",
+      "summary": "Act 3, islands. A castaway refuses to be rescued. He has never been as happy as on his island."
+    },
+    {
+      "id": "coconut-war",
+      "title": "The Coconut War",
+      "summary": "Act 3, islands. Two villages throw coconuts at each other every summer. This year someone got hurt."
+    },
+    {
+      "id": "sea-monster",
+      "title": "Seasick Monster",
+      "summary": "Act 3, islands. The sea monster doesn't attack ships, it is seasick and holds on to them. Brew ginger tea by the barrel."
+    },
+    {
+      "id": "pearl-diver",
+      "title": "The Last Pearl Diver",
+      "summary": "Act 3, islands. Old Noa wants to pass on her craft, but the young want to go to the city. Learn to hold your breath."
+    },
+    {
+      "id": "tide-cave",
+      "title": "Until High Tide",
+      "summary": "Act 3, islands. The entrance to the smugglers' cave is dry for only an hour. Get in, find the lists, get out."
+    }
+  ]
+}

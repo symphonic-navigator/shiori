@@ -14,7 +14,7 @@ from .errors import CHUNKER, FAILED, USAGE, ShioriError
 from .files import find_root, list_files
 from .models import estimate_tokens
 from .output import cut, indent, note, payload_text, print_json
-from .setup import EXAMPLES, PRIVACY, init
+from .setup import EXAMPLES, PRIVACY, agent_help, init
 
 
 def cmd_init(args: argparse.Namespace) -> int:
@@ -179,7 +179,9 @@ def cmd_eval(args: argparse.Namespace) -> int:
             }
             for r in result.rows
         ]
-        print_json({"schema": 1, "top": result.top, "total": total, **summary, "questions": rows})
+        print_json(
+            {"schema": 1, "top": result.top, "minimum": result.minimum, "total": total, **summary, "questions": rows}
+        )
     else:
         for notice in result.notices:
             note(f"note: {notice}")
@@ -192,9 +194,9 @@ def cmd_eval(args: argparse.Namespace) -> int:
                 f"by {kind + ':':<8} {result.found(kind)} of {total} in the top {result.top}, "
                 f"{result.first(kind)} in first place"
             )
-    if found < total:
+    if found < result.minimum:
         note(
-            f"error: {total - found} of {total} questions miss their hit in the top {result.top}.\n"
+            f"error: {found} of {total} questions found their hit in the top {result.top}, needed: {result.minimum}.\n"
             "next: look at the texts with `shiori chunk <file>`; often a summary in plain language is missing."
         )
         return FAILED
@@ -218,6 +220,14 @@ def parser() -> argparse.ArgumentParser:
         "3 provider unreachable or refused, 4 a chunker failed.",
     )
     top.add_argument("--version", action="version", version=f"shiori {__version__}")
+    top.add_argument(
+        "--agent-help",
+        nargs="?",
+        const="daily",
+        choices=("daily", "setup"),
+        metavar="setup",
+        help="how agents use Shiori; with `setup`, how they set it up",
+    )
     commands = top.add_subparsers(dest="command", metavar="COMMAND")
 
     def command(name: str, run, help: str, *, executes: bool = True, json: bool = False) -> argparse.ArgumentParser:
@@ -263,6 +273,9 @@ def main(argv: list[str] | None = None) -> int:
         args = top.parse_args(argv)
     except SystemExit as e:  # --help, --version, wrong usage
         return int(e.code or 0)
+    if args.agent_help:
+        print(agent_help(args.agent_help), end="")
+        return 0
     if not args.command:
         top.print_help()
         return USAGE

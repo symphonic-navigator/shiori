@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "cat-on-roof",
+      "title": "A Cat Named Baron",
+      "summary": "Act 1, village. The miller's cat Baron sits on the roof of the mill and won't come down. Lure him with fish."
+    },
+    {
+      "id": "well-water",
+      "title": "Bitter Water",
+      "summary": "Act 1, village. The water from the well tastes of metal and children fall ill. Climb down and find the cause."
+    },
+    {
+      "id": "scarecrow",
+      "title": "The Wandering Scarecrow",
+      "summary": "Act 1, village. Each morning the scarecrow stands in a different field. The farmer Jost accuses his neighbour."
+    },
+    {
+      "id": "wedding-ring",
+      "title": "The Ring in the Goose",
+      "summary": "Act 1, village. A goose has swallowed the bride's ring on the day of the wedding. Solve this without the butcher."
+    },
+    {
+      "id": "beehives",
+      "title": "Smoke and Honey",
+      "summary": "Act 1, village. The beekeeper is in bed with a broken leg. Harvest honey from his hives without being stung too often."
+    },
+    {
+      "id": "schoolhouse",
+      "title": "Lesson for a Teacher",
+      "summary": "Act 1, village. The teacher Alma can't get the children to sit still. Tell them a story from your journey."
+    },
+    {
+      "id": "stolen-bell",
+      "title": "The Church Without a Bell",
+      "summary": "Act 1, village. Thieves have taken the bronze bell overnight. Follow the wheel tracks into the forest."
+    },
+    {
+      "id": "baker-dawn",
+      "title": "Before Sunrise",
+      "summary": "Act 1, village. The baker overslept for the first time in thirty years. Help him bake sixty loaves before the market opens."
+    },
+    {
+      "id": "love-letters",
+      "title": "Letters Without a Name",
+      "summary": "Act 1, village. Somebody leaves anonymous love letters on Alma's desk. She wants to know who the author is."
+    },
+    {
+      "id": "flooded-field",
+      "title": "Dig a Ditch",
+      "summary": "Act 1, village. After the rain, the potato field is under water. Dig a drain with Jost before the harvest rots."
+    }
+  ]
+}

@@ -32,6 +32,7 @@ class Row:
 @dataclass(frozen=True)
 class Evaluation:
     top: int
+    minimum: int  # how many questions must be found; all, unless eval.toml accepts some misses
     rows: list[Row]
     notices: list[str]
 
@@ -42,7 +43,7 @@ class Evaluation:
         return sum(getattr(r, kind) == 1 for r in self.rows)
 
 
-def read_questions(config: Config) -> tuple[int, list[Question]]:
+def read_questions(config: Config) -> tuple[int, int, list[Question]]:
     def fail(message: str) -> ShioriError:
         return ShioriError(f"{FILE}: {message}", f"Write {EXAMPLE}.")
 
@@ -55,9 +56,10 @@ def read_questions(config: Config) -> tuple[int, list[Question]]:
     top = data.pop("top", 5)
     if type(top) is not int or top < 1:
         raise fail("`top` must be a number from 1.")
+    minimum = data.pop("minimum", None)
     tables = data.pop("question", None)
     if data:
-        raise fail(f"unknown key `{min(data)}`. Known: top, question.")
+        raise fail(f"unknown key `{min(data)}`. Known: top, minimum, question.")
     if not isinstance(tables, list) or not tables:
         raise fail("there is no [[question]].")
     questions = []
@@ -69,7 +71,11 @@ def read_questions(config: Config) -> tuple[int, list[Question]]:
         if not isinstance(expect, list) or not expect or not all(isinstance(e, str) for e in expect):
             raise fail(f"question {number} needs `expect`.")
         questions.append(Question(ask, tuple(expect)))
-    return top, questions
+    if minimum is None:
+        minimum = len(questions)
+    if type(minimum) is not int or not 0 <= minimum <= len(questions):
+        raise fail(f"`minimum` must be a number from 0 to the {len(questions)} questions there are.")
+    return top, minimum, questions
 
 
 def _rank(hits: list[Hit], expect: tuple[str, ...]) -> int | None:
@@ -80,7 +86,7 @@ def _rank(hits: list[Hit], expect: tuple[str, ...]) -> int | None:
 
 
 def evaluate(config: Config, execute: bool = True, progress: Callable[[str], None] = lambda m: None) -> Evaluation:
-    top, questions = read_questions(config)
+    top, minimum, questions = read_questions(config)
     space = require_space(config)
     collected = collect(config, list_files(config.root), execute)
     places = {place for path, row in collected.chunks.items() for c in row for place in (path, f"{path}#{c.anchor}")}
@@ -100,4 +106,4 @@ def evaluate(config: Config, execute: bool = True, progress: Callable[[str], Non
                     question, _rank(meaning, question.expect), _rank(by_words(collected, question.ask), question.expect)
                 )
             )
-    return Evaluation(top, rows, collected.notices)
+    return Evaluation(top, minimum, rows, collected.notices)

@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "royal-taster",
+      "title": "Bon Appetit, Majesty",
+      "summary": "Act 3, castle. The queen's food taster has resigned. Taste seven dishes, one of which is poisoned."
+    },
+    {
+      "id": "secret-passage",
+      "title": "Behind the Tapestry",
+      "summary": "Act 3, castle. A draught moves the tapestry in the great hall. Follow the secret passage to the bedroom of the chancellor."
+    },
+    {
+      "id": "dragon-peace",
+      "title": "Coffee With a Dragon",
+      "summary": "Act 3, castle. The dragon has not come to burn the castle. It wants to complain about the noise."
+    },
+    {
+      "id": "dungeon-escape",
+      "title": "Spoon by Spoon",
+      "summary": "Act 3, castle. The hero is locked up in the dungeon and escapes through a tunnel that a cellmate dug with a spoon."
+    },
+    {
+      "id": "coronation",
+      "title": "The Crown Is Too Big",
+      "summary": "Act 3, castle. The new king is eight years old and afraid of the ceremony. Rehearse the coronation with him."
+    },
+    {
+      "id": "spy",
+      "title": "The Third Chambermaid",
+      "summary": "Act 3, castle. One of the servants passes messages to the enemy. Set a trap with a false letter."
+    },
+    {
+      "id": "broken-armour",
+      "title": "Rust Never Sleeps",
+      "summary": "Act 3, castle. A knight can't get out of his rusty armour. He has been in there since the tournament."
+    },
+    {
+      "id": "portrait-eyes",
+      "title": "Eyes That Follow",
+      "summary": "Act 3, castle. A painting watches everyone who passes. Behind it sits the king's bored brother."
+    },
+    {
+      "id": "royal-garden",
+      "title": "The Hedge Maze",
+      "summary": "Act 3, castle. The princess hides in the hedge maze to avoid her engagement. Find her, but don't tell on her."
+    },
+    {
+      "id": "siege",
+      "title": "The Longest Night",
+      "summary": "Act 3, castle. The enemy stands before the walls. Organise boiling oil, bandages and courage until the sun comes up."
+    }
+  ]
+}

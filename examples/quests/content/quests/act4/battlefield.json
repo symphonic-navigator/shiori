@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "field-hospital",
+      "title": "No More Bandages",
+      "summary": "Act 4, battlefield. The surgeon Ada has run out of dressings. Tear up the banners of both armies for her."
+    },
+    {
+      "id": "truce",
+      "title": "Music Between the Lines",
+      "summary": "Act 4, battlefield. On the longest night of the year, enemies sing the same song. Arrange a ceasefire until morning."
+    },
+    {
+      "id": "deserter",
+      "title": "The Boy in the Barn",
+      "summary": "Act 4, battlefield. A deserter hides in a barn and is only sixteen. The officer asks whether you have seen anyone."
+    },
+    {
+      "id": "carrier-pigeon",
+      "title": "Feathered Messenger",
+      "summary": "Act 4, battlefield. The last carrier pigeon has an injured wing. Take its message on foot through the enemy's lines."
+    },
+    {
+      "id": "war-horse",
+      "title": "Thunder Is Afraid",
+      "summary": "Act 4, battlefield. A war horse shies at cannon fire since its rider fell. Win its trust."
+    },
+    {
+      "id": "false-orders",
+      "title": "Attack at Dawn",
+      "summary": "Act 4, battlefield. The order to attack is a forgery. Prove it before the troops march."
+    },
+    {
+      "id": "letters-home",
+      "title": "Letters Home",
+      "summary": "Act 4, battlefield. A soldier who can't write dictates a farewell letter to his family."
+    },
+    {
+      "id": "mine-clearing",
+      "title": "Careful Steps",
+      "summary": "Act 4, battlefield. A meadow is full of buried charges. Mark a safe path for the refugees."
+    },
+    {
+      "id": "field-kitchen",
+      "title": "Soup From Stones",
+      "summary": "Act 4, battlefield. The company's cook has nothing left but stones and a kettle. Talk everyone into contributing something."
+    },
+    {
+      "id": "general-chess",
+      "title": "The General Won't Lose",
+      "summary": "Act 4, battlefield. The general decides the battle over a board game with his rival. Someone has to whisper to him."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "dream-seller",
+      "title": "Dreams by the Ounce",
+      "summary": "Side quest, night market. A stallholder sells other people's dreams in jars. One of them belongs to the hero."
+    },
+    {
+      "id": "haggling",
+      "title": "Never the First Price",
+      "summary": "Side quest, night market. Bargain for a lamp until the dealer laughs, cries and finally invites you for dinner."
+    },
+    {
+      "id": "wrong-change",
+      "title": "One Penny Too Much",
+      "summary": "Side quest, night market. A trader gave too much change. Give it back, or see what happens to the honest and the dishonest."
+    },
+    {
+      "id": "fortune-teller",
+      "title": "She Sees Nothing",
+      "summary": "Side quest, night market. The fortune teller has lost her gift and asks the hero to help her bluff through the evening."
+    },
+    {
+      "id": "spice-mix",
+      "title": "Seven Spices",
+      "summary": "Side quest, night market. Sniff out seven spices with your eyes blindfolded to win a sack of saffron."
+    },
+    {
+      "id": "shadow-puppets",
+      "title": "A Play of Shadows",
+      "summary": "Side quest, night market. The puppeteer's hands tremble. Stand in for him behind the screen and move the shadow puppets."
+    },
+    {
+      "id": "stolen-recipe",
+      "title": "The Dumpling War",
+      "summary": "Side quest, night market. Two sisters accuse each other of stealing grandmother's dumpling recipe. Taste and decide."
+    },
+    {
+      "id": "firework",
+      "title": "The Last Rocket",
+      "summary": "Side quest, night market. The firework maker has one rocket left and wants to dedicate it to someone who has moved away."
+    },
+    {
+      "id": "lost-tourist",
+      "title": "Which Way Is North?",
+      "summary": "Side quest, night market. A foreign visitor holds the city plan upside down. Walk him to his inn without sharing a language."
+    },
+    {
+      "id": "masked-dancer",
+      "title": "The Dancer in the Fox Mask",
+      "summary": "Side quest, night market. A dancer in a fox mask vanishes each time the music stops. Keep the musicians playing."
+    }
+  ]
+}

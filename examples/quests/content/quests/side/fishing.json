@@ -1,0 +1,54 @@
+{
+  "quests": [
+    {
+      "id": "giant-catfish",
+      "title": "The Whiskered Giant",
+      "summary": "Side quest. Anglers talk about a catfish as long as a rowing boat. Catch it, take a picture and let it go."
+    },
+    {
+      "id": "ice-fishing",
+      "title": "A Hole in the Ice",
+      "summary": "Side quest. Sit silently next to the old man at the hole in the ice until he starts to talk."
+    },
+    {
+      "id": "bait",
+      "title": "The Perfect Bait",
+      "summary": "Side quest. Every angler swears by a different bait: cheese, worms or a love song. Try them all."
+    },
+    {
+      "id": "fishing-contest",
+      "title": "Weighed and Found Heavy",
+      "summary": "Side quest. At the fishing contest somebody puts lead into the winning trout. Expose the fraud."
+    },
+    {
+      "id": "old-boot",
+      "title": "Another Boot",
+      "summary": "Side quest. Collect eight boots from the river. The cobbler turns them into four pairs."
+    },
+    {
+      "id": "eel-night",
+      "title": "Slippery Business",
+      "summary": "Side quest. Eels cross the wet meadow at night. Carry a bucketful over the road."
+    },
+    {
+      "id": "koi-pond",
+      "title": "The Golden Koi",
+      "summary": "Side quest. A koi in the garden of the temple brings luck, but only for those who don't ask for anything."
+    },
+    {
+      "id": "salmon-run",
+      "title": "Upstream",
+      "summary": "Side quest. A dam blocks the salmon on their way to spawn. Build steps for them out of stones."
+    },
+    {
+      "id": "fly-tying",
+      "title": "Feather and Thread",
+      "summary": "Side quest. Learn to tie artificial flies from a retired assassin with very steady hands."
+    },
+    {
+      "id": "drifting-boat",
+      "title": "Without Oars",
+      "summary": "Side quest. The boat drifts towards the waterfall and the oars are gone. Improvise with a frying pan."
+    }
+  ]
+}

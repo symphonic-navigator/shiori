@@ -186,6 +186,21 @@ def test_an_aborted_sync_resumes(repo, fake, monkeypatch):
     assert len(fake.texts) == 4
 
 
+def test_a_failure_with_many_batches_waiting_ends_soon(repo, fake, monkeypatch):
+    import threading
+
+    many(repo, 60)
+    monkeypatch.setattr(sync_module, "BATCH_TEXTS", 1)
+    monkeypatch.setattr(sync_module, "PARALLEL", 2)
+    fake.fail_after = 3
+    results = []
+    run = threading.Thread(target=lambda: results.append(repo.run("sync")), daemon=True)
+    run.start()
+    run.join(timeout=15)
+    assert results and results[0].code == 3
+    assert len(fake.requests) < 25, "the waiting batches are not sent any more"
+
+
 def test_one_sync_at_a_time(synced):
     (synced.root / ".shiori/cache").mkdir(exist_ok=True)
     with open(synced.root / ".shiori/cache/sync.lock", "w") as lock:
